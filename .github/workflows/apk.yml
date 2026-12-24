@@ -9,6 +9,6 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.7' }
-      - run: gradle assembleDebug
+      - run: gradle -p DualCam-v3 assembleDebug
       - uses: actions/upload-artifact@v4
-        with: { name: DualCam-v3, path: app/build/outputs/apk/debug/*.apk }
+        with: { name: DualCam-v3, path: DualCam-v3/app/build/outputs/apk/debug/*.apk }
